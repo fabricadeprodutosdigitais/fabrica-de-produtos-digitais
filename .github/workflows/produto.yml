@@ -1,13 +1,5 @@
 name: Fabrica de Produtos - Unificado (1 commit por dia)
 
-# UNIFICADO - substitui produto.yml
-# Regras pos-suspensao GitHub (ticket #4851740):
-# - 1 execucao por dia, 1 commit por dia
-# - Sem GitHub Pages (sem pages-build-deployment)
-# - Sem index.html de loja, sem preco, sem botao Comprar no repo
-# - Vendas SOMENTE na Cakto / Kiwify / Hotmart (externo)
-# - main.yml (postar no Facebook/Instagram) fica PAUSADO por enquanto
-
 on:
   workflow_dispatch:
     inputs:
@@ -55,7 +47,7 @@ jobs:
       GDRIVE_OAUTH_REFRESH_TOKEN: ${{ secrets.GDRIVE_OAUTH_REFRESH_TOKEN }}
       FABRICA_DRY_RUN: ${{ vars.FABRICA_DRY_RUN || secrets.FABRICA_DRY_RUN || 'true' }}
       FABRICA_PAUSADA: ${{ vars.FABRICA_PAUSADA || secrets.FABRICA_PAUSADA || 'false' }}
-      FABRICA_MAX_POR_DIA: '1'  # TRAVADO EM 1 por dia ate o GitHub voltar a confiar
+      FABRICA_MAX_POR_DIA: '1'
       PRODUTO_TOPICO: ${{ secrets.PRODUTO_TOPICO }}
       EVENTO: ${{ github.event_name }}
       ACAO_INPUT: ${{ github.event.inputs.acao }}
@@ -74,16 +66,15 @@ jobs:
         run: |
           if [ "$EVENTO" = "workflow_dispatch" ]; then ACAO="${ACAO_INPUT:-criar}"; else ACAO=criar; LOTE="--lote"; fi
           echo "Acao: $ACAO"
+          echo "FABRICA_PAUSADA=$FABRICA_PAUSADA FABRICA_DRY_RUN=$FABRICA_DRY_RUN FABRICA_MAX_POR_DIA=$FABRICA_MAX_POR_DIA"
           if [ "$ACAO" = "definir-link" ]; then
             if [ -z "$PRODUTO_ID" ] || [ -z "$LINK_COMPRA" ]; then echo "definir-link exige produto_id e link_compra"; exit 1; fi
             python -m fabrica_produtos definir-link --id "$PRODUTO_ID" --link "$LINK_COMPRA"
           else
             python -m fabrica_produtos "$ACAO" ${LOTE:-}
           fi
-
-      # REMOVIDO: passo "Atualiza a pagina link-na-bio (hub)"
-      # Motivo: ele gerava index.html e alimentava o GitHub Pages, que causou a suspensao.
-      # O link-na-bio agora fica so na bio do Instagram/TikTok, apontando para Cakto.
+          echo "--- arquivos gerados ---"
+          ls -R catalogo docs 2>/dev/null || echo "NENHUM arquivo em catalogo/docs - a fabrica nao gerou nada (veja DRY_RUN / PAUSADA)"
 
       - name: Roteiros de Reels dos produtos novos
         if: always()
@@ -108,9 +99,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # So catalogo + capas. NUNCA index.html de loja, nunca Pages.
+          # CORRECAO v2: catalogo/ foi apagado na limpeza pos-suspensao.
+          # Recria as pastas vazias antes do git add, para nao dar "pathspec did not match"
+          mkdir -p catalogo docs/capas
+          # .gitkeep para a pasta existir mesmo sem produto (o git nao guarda pasta vazia)
+          touch catalogo/.gitkeep docs/.gitkeep
           git add catalogo docs
-          # Trava de seguranca: se por acidente existir index.html de loja, nao commita
           if git diff --cached --name-only | grep -q "index.html"; then echo "::error::index.html de loja detectado, abortando commit"; exit 1; fi
           if git diff --cached --quiet; then echo "Catalogo sem mudancas"; exit 0; fi
           git commit -m "Atualiza catalogo (1x/dia)"
