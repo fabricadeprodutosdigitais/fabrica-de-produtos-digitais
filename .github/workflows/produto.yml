@@ -1,4 +1,4 @@
-name: Fabrica de Produtos - Unificado (1 commit por dia)
+name: Fabrica de Produtos - Unificado v3 (1 commit por dia)
 
 on:
   workflow_dispatch:
@@ -58,8 +58,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-          cache: "pip"
-          cache-dependency-path: fabrica_produtos/requirements_fabrica.txt
+          # SEM cache-dependency-path: a pasta fabrica_produtos/ foi apagada na limpeza
+          # pos-suspensao. Com cache, o setup-python falha antes de comecar.
+      - name: Verifica se o codigo da fabrica existe
+        run: |
+          if [ ! -f "fabrica_produtos/requirements_fabrica.txt" ]; then
+            echo "::error::Codigo da fabrica NAO encontrado. A pasta fabrica_produtos/ foi apagada na limpeza pos-suspensao. Restaure o codigo antes de rodar."
+            ls -la
+            exit 1
+          fi
+          echo "Codigo encontrado."
       - run: pip install -r fabrica_produtos/requirements_fabrica.txt
 
       - name: Executa a fabrica (1 lote por dia)
