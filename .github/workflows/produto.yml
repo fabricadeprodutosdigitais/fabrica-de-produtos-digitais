@@ -1,4 +1,4 @@
-name: Fabrica de Produtos - Unificado v3 (1 commit por dia)
+name: Fabrica de Produtos - Unificado v4 (1 commit por dia)
 
 on:
   workflow_dispatch:
@@ -102,6 +102,22 @@ jobs:
           path: docs/capas/*.png
           if-no-files-found: ignore
 
+      - name: Trava de 1 commit por dia (conta commits de hoje)
+        if: always()
+        run: |
+          feitos=$(git log --since="$(date +%F) 00:00:00 -0300" --oneline | wc -l)
+          echo "Commits hoje: $feitos"
+          if [ "$feitos" -ge 1 ]; then echo "::warning::Ja existe 1 commit hoje. O passo de commit abaixo vai pular se nao houver nada novo."; fi
+
+      - name: Bloqueio anti-loja (v4 - inclui CNAME e .nojekyll)
+        if: always()
+        run: |
+          if git ls-files -o -m --exclude-standard | grep -Ei '(^|/)index\.html$|(^|/)CNAME$|\.nojekyll$|_config\.yml$'; then
+            echo "::error::Arquivo de loja/Pages detectado. Abortando."
+            exit 1
+          fi
+          echo "Sem arquivos de loja/Pages."
+
       - name: UNICO commit do dia - Guarda o catalogo
         if: always()
         run: |
@@ -113,7 +129,7 @@ jobs:
           # .gitkeep para a pasta existir mesmo sem produto (o git nao guarda pasta vazia)
           touch catalogo/.gitkeep docs/.gitkeep
           git add catalogo docs
-          if git diff --cached --name-only | grep -q "index.html"; then echo "::error::index.html de loja detectado, abortando commit"; exit 1; fi
+          if git diff --cached --name-only | grep -Ei "(^|/)index\.html$|(^|/)CNAME$|\.nojekyll$"; then echo "::error::Arquivo de loja/Pages detectado no commit, abortando"; exit 1; fi
           if git diff --cached --quiet; then echo "Catalogo sem mudancas"; exit 0; fi
           git commit -m "Atualiza catalogo (1x/dia)"
           git pull --rebase origin "$GITHUB_REF_NAME"
