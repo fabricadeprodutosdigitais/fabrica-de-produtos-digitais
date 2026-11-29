@@ -1,0 +1,59 @@
+{
+  "versao": 1,
+  "produtos": [
+    {
+      "nome": "Guia Prático de Organização Financeira Pessoal",
+      "tipo": "Guia",
+      "preco": 8.9,
+      "promessa": "Aprenda a mapear seus gastos, planejar suas contas mensais e criar uma rotina de controle financeiro com passos claros.",
+      "publico": "Pessoas que buscam sair da desorganização com o dinheiro e estabelecer um controle diário sobre suas receitas e despesas.",
+      "conteudos": [
+        "Mapeamento completo de despesas e receitas",
+        "Classificação entre gastos essenciais e variáveis",
+        "Criação de um orçamento mensal funcional",
+        "Estratégia prática para quitação de pendências financeiras",
+        "Construção de uma reserva para imprevistos"
+      ],
+      "descricao_oferta": "Este guia prático foi desenvolvido para quem deseja organizar a vida financeira a partir do zero, sem termos difíceis ou fórmulas irreais. Ao longo de cinco capítulos objetivos, você aprenderá a registrar suas entradas e saídas, separar despesas indispensáveis daquelas que podem ser ajustadas, estruturar um planejamento para o mês todo, lidar com pendências e dar os primeiros passos para formar uma reserva para emergências. O material traz orientações diretas, exemplos do dia a dia e exercícios rápidos para aplicar imediatamente no seu caderno ou bloco de notas.",
+      "capitulos": [
+        {
+          "titulo": "Mapeamento completo de despesas e receitas",
+          "texto": "O primeiro passo para organizar a vida financeira é saber com exatidão quanto dinheiro entra e quanto sai da sua rotina. Para realizar esse mapeamento, siga estas etapas simples: primeiro, anote em uma folha ou bloco de notas todas as fontes de renda líquida que você recebe no mês. Em segundo lugar, registre absolutamente todas as saídas de dinheiro durante trinta dias, desde compras rotineiras até pagamentos de serviços. Por fim, agrupe essas saídas semanalmente para entender em qual período do mês ocorre o maior volume de desembolsos.\n\nExemplo: se você recebe uma remuneração líquida de 2.000 reais, liste essa quantia no topo da folha. Ao longo dos dias, anote a data e o valor exato de cada gasto, como 15 reais no transporte, 45 reais na farmácia e 400 reais no supermercado.\n\nMini-exercício: pegue o extrato bancário dos seus últimos sete dias e transcreva cada operação para um papel, calculando a soma total gasta no período para identificar onde o dinheiro foi utilizado."
+        },
+        {
+          "titulo": "Classificação entre gastos essenciais e variáveis",
+          "texto": "Após listar todos os seus gastos, o próximo passo consiste em categorizar cada saída para entender para onde seus recursos estão sendo canalizados. O processo prático envolve quatro ações: primeiro, identifique as despesas essenciais, que são aquelas indispensáveis para sobrevivência e manutenção básica, como moradia, alimentação básica, água, energia e transporte para o trabalho. Segundo, marque as despesas variáveis ou de estilo de vida, que incluem passeios, assinaturas não essenciais e compras impulsivas. Terceiro, some os totais de cada grupo de forma independente. Quarto, compare o peso de cada categoria em relação à sua renda total.\n\nExemplo: pagar a fatura de energia elétrica ou o aluguel entra na coluna de custos essenciais; já comprar lanches por aplicativo ou manter três serviços diferentes de transmissão de vídeo entra na coluna de gastos variáveis.\n\nMini-exercício: analise as anotações da última semana, circule três gastos variáveis e avalie de forma realista se algum deles poderia ser reduzido ou suspenso nas próximas semanas."
+        },
+        {
+          "titulo": "Criação de um orçamento mensal funcional",
+          "texto": "Com os dados em mãos, é hora de estruturar um orçamento antes que o próximo mês comece, evitando surpresas ao longo dos dias. Siga este roteiro prático: defina o total da renda disponível para o mês seguinte; aloque primeiramente os valores integrais necessários para cobrir todas as despesas essenciais mapeadas; em seguida, estipule um teto máximo para os gastos variáveis, dividindo esse valor pelo número de semanas do mês; por fim, revise os valores semanalmente para garantir que o teto estabelecido não seja ultrapassado.\n\nExemplo: com uma renda de 2.400 reais, você pode planejar 1.500 reais para cobrir despesas essenciais, fixar um limite de 600 reais para despesas variáveis ao longo do mês e reservar os 300 reais restantes para cobrir eventuais imprevistos orçamentários.\n\nMini-exercício: escreva em uma folha o planejamento orçamentário do próximo mês, distribuindo sua renda esperada entre os limites de custos fixos essenciais e o teto máximo permitido para gastos secundários."
+        },
+        {
+          "titulo": "Estratégia prática para quitação de pendências financeiras",
+          "texto": "Lidar com pendências exige organização lógica e clareza sobre os contratos existentes. O método para organizar débitos segue passos diretos: primeiramente, faça um levantamento de todas as pendências ativas, anotando credor, saldo total devedor, valor da parcela e data de vencimento. Depois, identifique quais compromissos possuem encargos mais elevados por atraso, como cartões de crédito e limites de conta. Em seguida, contate o credor para solicitar propostas formais de negociação com parcelas que caibam no orçamento fixado no capítulo anterior. Por fim, mantenha os pagamentos acordados em dia.\n\nExemplo: uma dívida de cartão com encargos recorrentes deve ser renegociada de forma prioritária em relação a um débito que possua taxas mais amenas e parcelas regulares já contratadas.\n\nMini-exercício: monte uma lista simples contendo o nome da instituição, o valor pendente e a data de vencimento de todas as suas contas em aberto para visualizar claramente a situação atual."
+        },
+        {
+          "titulo": "Construção de uma reserva para imprevistos",
+          "texto": "A reserva de segurança tem a função exclusiva de absorver imprevistos sem que você precise recorrer a débitos ou comprometer o orçamento mensal. Para iniciar, aplique o seguinte roteiro: calcule o valor médio necessário para manter suas despesas essenciais durante trinta dias; defina uma meta inicial acessível, como atingir o equivalente a esse primeiro mês de custos básicos; abra uma conta separada da sua movimentação rotineira, preferencialmente sem tarifas de manutenção e com possibilidade de resgate imediato; transfira uma quantia predeterminada todo início de mês, logo após receber sua renda; utilize o montante unicamente em casos de real necessidade, como despesas médicas urgentes ou reparos indispensáveis da residência.\n\nExemplo: caso suas contas essenciais somem 1.200 reais ao mês, você pode guardar 100 reais mensalmente até atingir a primeira meta de segurança estipulada.\n\nMini-exercício: determine o valor exato que você consegue separar no seu próximo recebimento e anote a data exata em que fará essa transferência para a conta da reserva."
+        }
+      ],
+      "nicho": "Finanças pessoais para iniciantes",
+      "id": "p20261128-1",
+      "criado_em": "2026-11-28T21:21:54-03:00",
+      "preco_texto": "R$ 8,90",
+      "status": "pronto",
+      "plataforma": "cakto",
+      "link_compra": "https://pay.cakto.com.br/4dxwovi",
+      "historico": [
+        {
+          "quando": "2026-11-28T21:21:54-03:00",
+          "evento": "aprovado por orientador + travas de código em 1 rodada(s)"
+        },
+        {
+          "quando": "2026-11-28T21:21:57-03:00",
+          "evento": "registrado na cakto por API; link recebido"
+        }
+      ]
+    }
+  ]
+}
