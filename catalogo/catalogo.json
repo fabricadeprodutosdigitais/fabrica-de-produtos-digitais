@@ -54,6 +54,60 @@
           "evento": "registrado na cakto por API; link recebido"
         }
       ]
+    },
+    {
+      "nome": "Rotina em Ordem: Guia Prático de Produtividade Diária",
+      "tipo": "Guia",
+      "preco": 8.9,
+      "promessa": "Aprenda a estruturar o seu dia, eliminar tarefas dispersas e focar no que realmente precisa ser feito com métodos simples de organização.",
+      "publico": "Profissionais e estudantes que sentem o dia desorganizado e desejam planejar suas tarefas diárias com clareza e previsibilidade.",
+      "conteudos": [
+        "Mapeamento e auditoria do tempo diário",
+        "Definição de prioridades com a matriz de importância",
+        "Organização da agenda em blocos de tempo",
+        "Controle de distrações e pausas conscientes",
+        "Revisão semanal e ajustes na rotina"
+      ],
+      "descricao_oferta": "Este guia prático ensina como organizar sua rotina diária sem fórmulas mirabolantes. Em cinco capítulos diretos, você aprenderá a mapear onde seu tempo é gasto, priorizar tarefas importantes, estruturar sua agenda em blocos focados, reduzir distrações e realizar revisões semanais consistentes. O material traz passos claros, exemplos do dia a dia e exercícios práticos para você aplicar imediatamente em um caderno ou aplicativo básico, conquistando mais clareza e previsibilidade no seu cotidiano.",
+      "capitulos": [
+        {
+          "titulo": "Mapeamento e auditoria do tempo diário",
+          "texto": "Para organizar o dia, primeiro é necessário enxergar como as horas são realmente utilizadas. Passo 1: Mantenha um bloco de papel ou aplicativo de notas aberto ao lado do teclado. Passo 2: Toda vez que mudar de atividade, anote o horário inicial, o horário final e o que foi realizado. Não confie na memória para preencher isso no fim da tarde. Passo 3: Ao final do dia, agrupe as anotações em categorias simples: tarefas principais, comunicação rápida e pausas não planejadas. Esse mapeamento revela padrões invisíveis de desperdício de energia.\n\nExemplo: Um assistente administrativo acreditava passar seis horas diárias em relatórios complexos. Ao fazer a auditoria, descobriu que passava apenas duas horas concentrado e quatro horas atendendo a pedidos urgentes e checando notificações de e-mail a cada dez minutos.\n\nMini-exercício: Escolha um dia útil desta semana para registrar cada transição de atividade em uma folha. Ao final do expediente, calcule o tempo total gasto em tarefas prioritárias versus tarefas secundárias e anote a sua principal surpresa."
+        },
+        {
+          "titulo": "Definição de prioridades com a matriz de importância",
+          "texto": "Nem tudo o que parece urgente merece sua atenção imediata. Priorizar consiste em decidir o que não fazer agora. Passo 1: Escreva em uma lista simples todas as demandas pendentes para o dia seguinte. Passo 2: Separe as tarefas entre estruturais (aquelas que geram impacto duradouro) e circunstanciais (avisos, burocracias e respostas rápidas). Passo 3: Selecione no máximo três tarefas estruturais para compor a lista prioritária do dia. O restante só entra em execução se houver tempo livre após a conclusão dessas três.\n\nExemplo: Um designer gráfico costumava começar o dia respondendo mensagens no chat corporativo e terminava a tarde sem tempo para desenhar as telas principais do projeto. Ao inverter a ordem e definir o layout da tela como a prioridade número um, ele garantiu a entrega central antes das distrações diárias.\n\nMini-exercício: Olhe para a sua lista de pendências atual. Selecione apenas duas atividades que tornariam o seu dia produtivo caso fossem as únicas concluídas. Escreva essas duas em um cartão à parte e ignore as outras até terminá-las."
+        },
+        {
+          "titulo": "Organização da agenda em blocos de tempo",
+          "texto": "Trabalhar sem horários definidos faz com que as tarefas se espalhem e ocupem todo o período disponível. A técnica de blocos de tempo resolve isso ao agrupar atividades semelhantes. Passo 1: Divida seu horário de trabalho em intervalos de 60 a 90 minutos. Passo 2: Associe um bloco temático a cada intervalo, como 'produção técnica', 'reuniões' ou 'atendimento a mensagens'. Passo 3: Trate cada bloco como um compromisso inegociável, sem alternar entre diferentes tipos de tarefas durante o mesmo intervalo.\n\nExemplo: Um contador dividiu sua manhã em dois blocos de 90 minutos para reconciliação fiscal com foco total, e deixou um bloco único de 45 minutos no fim do expediente para ler e-mails e emitir certidões simples, eliminando a sensação de correr o dia inteiro sem terminar nada.\n\nMini-exercício: Pegue uma folha em branco e rascunhe os horários de amanhã das 08h às 18h. Reserve pelo menos um bloco ininterrupto de 90 minutos na parte da manhã exclusivamente para a tarefa mais difícil da sua lista."
+        },
+        {
+          "titulo": "Controle de distrações e pausas conscientes",
+          "texto": "A produtividade depende tanto de saber trabalhar quanto de saber pausar. A alternância contínua entre foco e dispersão consome energia mental preciosa. Passo 1: Elimine os estímulos externos antes de iniciar uma tarefa, desativando avisos do computador e colocando o celular fora do campo de visão. Passo 2: Mantenha ao lado do teclado um papel rascunho chamado 'lista de captura' para anotar pensamentos avulsos que surjam sem interromper o fluxo atual. Passo 3: Levante-se a cada cinquenta minutos para beber água e esticar o corpo, evitando usar as pausas para olhar redes sociais.\n\nExemplo: Uma pesquisadora sentia vontade constante de pesquisar termos paralelos enquanto escrevia seus artigos. Ao criar uma folha de captura, ela passou a anotar o termo em dez segundos e continuava a escrita, pesquisando todos os itens juntos somente no final do período.\n\nMini-exercício: Execute um ciclo de foco de 40 minutos hoje com todas as notificações desativadas e o telefone em outro ambiente. Ao final, faça uma pausa física de cinco minutos longe de qualquer tela."
+        },
+        {
+          "titulo": "Revisão semanal e ajustes na rotina",
+          "texto": "Uma rotina não deve ser rígida, mas ajustável às demandas reais. A revisão semanal garante que pendências não se transformem em emergências. Passo 1: Reserve trinta minutos no final da sexta-feira ou no domingo à tarde para avaliar a semana que passou. Passo 2: Verifique os blocos de tempo que não foram cumpridos e identifique os motivos, como reuniões imprevistas ou subestimação de prazos. Passo 3: Projete os próximos cinco dias úteis, alocando primeiro os compromissos fixos e depois as prioridades estratégicas, evitando sobrecarregar a segunda-feira.\n\nExemplo: Um coordenador percebeu na revisão semanal que todas as terças-feiras ficavam sobrecarregadas por causa de reuniões de alinhamento. Ele ajustou sua agenda para não agendar nenhuma entrega complexa nesse dia, distribuindo as demandas de concentração para quartas e quintas.\n\nMini-exercício: Reserve os próximos vinte minutos para auditar sua semana: liste três tarefas concluídas com sucesso, duas demandas pendentes que precisam ser reprogramadas e monte a estrutura geral dos seus próximos três dias de trabalho."
+        }
+      ],
+      "nicho": "Produtividade e organização da rotina",
+      "id": "p20261129-1",
+      "criado_em": "2026-11-29T14:36:00-03:00",
+      "preco_texto": "R$ 8,90",
+      "status": "pronto",
+      "plataforma": "cakto",
+      "link_compra": "https://pay.cakto.com.br/o4iksm3",
+      "historico": [
+        {
+          "quando": "2026-11-29T14:36:00-03:00",
+          "evento": "aprovado por orientador + travas de código em 1 rodada(s)"
+        },
+        {
+          "quando": "2026-11-29T14:36:03-03:00",
+          "evento": "registrado na cakto por API; link recebido"
+        }
+      ]
     }
   ]
 }
