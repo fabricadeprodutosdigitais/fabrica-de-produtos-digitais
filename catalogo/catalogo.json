@@ -108,6 +108,60 @@
           "evento": "registrado na cakto por API; link recebido"
         }
       ]
+    },
+    {
+      "nome": "Guia Fit de Receitas Saudáveis - 4 Receitas Essenciais",
+      "tipo": "Pacote",
+      "preco": 19.9,
+      "promessa": "Aprenda a organizar e preparar refeições fit com receitas práticas e passo a passo.",
+      "publico": "Para quem quer melhorar a alimentação diária com opções saudáveis e rápidas.",
+      "conteudos": [
+        "Planejamento semanal de refeições",
+        "Café da manhã rápido e nutritivo",
+        "Almoços leves e equilibrados",
+        "Lanches saudáveis para energia",
+        "Jantares low carb e reconfortantes"
+      ],
+      "descricao_oferta": "Um guia em PDF com 5 capítulos que ensinam a organizar, preparar e variar refeições fit. Você receberá passos concretos, exemplos reais e mini‑exercícios para aplicar imediatamente, para apoiar a organização da rotina alimentar. O PDF inclui sumário, numeração de páginas e aviso sobre a necessidade de orientação profissional.",
+      "capitulos": [
+        {
+          "titulo": "Capítulo 1 – Planejamento semanal de refeições fit",
+          "texto": "Um planejamento bem estruturado reduz compras impulsivas, diminui o desperdício e ajuda a manter opções saudáveis ao longo da semana. \n\n**Etapas para montar o plano**\n1. Defina um objetivo simples, como “incluir duas fontes de proteína vegetal por dia”.\n2. Analise a agenda: marque os dias em que há mais tempo para cozinhar e os que exigem preparos rápidos.\n3. Selecione cinco receitas principais que atendam ao objetivo, priorizando variedade de legumes, grãos e proteínas.\n4. Elabore a lista de compras dividindo os itens por categorias (verduras, proteínas, carboidratos, temperos).\n5. Reserve 30 minutos no domingo para pré‑preparar: lavar e cortar legumes, cozinhar grãos e porcionar proteínas.\n\n**Exemplo de plano semanal**\n- Segunda‑feira: Bowl de quinoa (½ xícara) com tofu grelhado (100 g) e mix de legumes assados (200 g).\n- Terça‑feira: Salada de grão‑de‑bico (½ xícara) com espinafre, tomate cereja e ovo pochê.\n- Quarta‑feira: Wrap de alface recheado com peito de frango desfiado (120 g) e cenoura ralada.\n- Quinta‑feira: Espaguete de abobrinha ao pesto de manjericão.\n- Sexta‑feira: Omelete de claras (3 unidades) com espinafre e cogumelos.\n\n**Mini‑exercício**\nPegue a sua agenda da próxima semana e, usando a estrutura acima, crie um plano de refeições incluindo pelo menos três opções diferentes de café da manhã, almoço e jantar. Anote a lista de compras e a tarefa de pré‑preparo que você realizará no fim de semana.\n\n**Lista de compras sugerida**\n- Quinoa: 250 g\n- Tofu firme: 300 g\n- Grão‑de‑bico seco: 200 g\n- Peito de frango: 400 g\n- Ovos: 12 unidades\n- Abobrinha: 3 unidades médias\n- Espinafre fresco: 200 g\n- Tomate cereja: 250 g\n- Cenoura: 4 unidades\n- Manjericão fresco, azeite, sal e pimenta a gosto.\n\n**Aviso**: Este guia não substitui orientação de nutricionista ou médico. Verifique possíveis alergênicos como glúten, lactose ou oleaginosas nas receitas."
+        },
+        {
+          "titulo": "Capítulo 2 – Café da manhã rápido e nutritivo",
+          "texto": "Começar o dia com uma combinação equilibrada de carboidrato complexo, proteína, fibra e gordura saudável ajuda a manter a energia nas primeiras horas. \n\n**Estrutura base**\n- Carboidrato: aveia em flocos, tapioca integral ou pão de sementes.\n- Proteína: iogurte natural, ovos, queijo cottage ou proteína vegetal em pó.\n- Fibra/gordura: sementes de chia, linhaça, castanhas ou abacate.\n- Fruta: fresca ou desidratada para doçura natural.\n\n**Receita exemplo – Overnight oats de frutas vermelhas**\n*Ingredientes (rendimento: 1 porção)*\n- ½ xícara (45 g) de aveia em flocos\n- 1 copo (240 ml) de leite vegetal (amêndoas ou aveia)\n- 1 colher (chá) de sementes de chia\n- ½ banana em rodelas\n- ½ xícara (70 g) de frutas vermelhas congeladas\n- 1 colher (chá) de mel (opcional)\n\n*Modo de preparo*\n1. Em um pote com tampa, misture a aveia, o leite vegetal e a chia.\n2. Tampe e deixe na geladeira por pelo menos 4 h ou durante a noite.\n3. Pela manhã, adicione a banana, as frutas vermelhas e o mel, mexendo levemente.\n\n*Tempo*: 5 min (preparo) + 4 h (hidratação).\n*Variações*: substituir a banana por maçã ralada, usar proteína em pó ou trocar a fruta vermelha por manga.\n*Armazenamento*: pode ser conservado na geladeira por até 3 dias.\n*Lista de compras*: aveia, leite vegetal, chia, bananas, frutas vermelhas, mel.\n\n**Mini‑exercício**\nOlhe os itens que já tem na despensa e crie três combinações de café da manhã seguindo a estrutura base. Anote os ingredientes, as quantidades e o modo de preparo rápido (máximo 5 min).\n\n**Aviso**: Este guia não substitui orientação de nutricionista ou médico. Atenção a alergênicos como lactose (iogurte) e oleaginosas (castanhas)."
+        },
+        {
+          "titulo": "Capítulo 3 – Almoços leves e equilibrados",
+          "texto": "Um almoço bem distribuído entre vegetais, proteína magra e carboidrato complexo facilita a digestão e oferece energia para a tarde. \n\n**Proporção recomendada**\n- ½ do prato com vegetais variados (crus ou cozidos)\n- ¼ com proteína magra (frango, peixe, leguminosas)\n- ¼ com carboidrato complexo (quinoa, arroz integral, batata doce).\n\n**Receita exemplo – Bowl de quinoa com salmão grelhado e legumes coloridos**\n*Ingredientes (rendimento: 2 porções)*\n- 1 xícara (170 g) de quinoa crua\n- 200 g de filé de salmão\n- 1 colher (sopa) de azeite de oliva\n- 1 cenoura média em tiras finas\n- ½ pimentão vermelho em tiras\n- 1 xícara (150 g) de brócolis cozido no vapor\n- Suco de ½ limão\n- Sal e pimenta a gosto\n- Sementes de abóbora torradas (opcional)\n\n*Modo de preparo*\n1. Lave a quinoa e cozinhe em 2 xícaras de água por 15 min, até absorver todo o líquido. Deixe descansar 5 min.\n2. Enquanto a quinoa cozinha, tempere o salmão com sal, pimenta e suco de limão.\n3. Aqueça metade do azeite em uma frigideira antiaderente e grelhe o salmão 3 min de cada lado (ou até atingir 63°C no centro). Reserve.\n4. Na mesma frigideira, refogue a cenoura e o pimentão com o restante do azeite por 4 min, mantendo a crocância.\n5. Monte o bowl: ½ prato com quinoa, ¼ com salmão fatiado e ¼ com o mix de legumes e brócolis.\n6. Finalize com sementes de abóbora e um fio de azeite.\n\n*Tempo*: 25 min.\n*Rendimento*: 2 porções.\n*Variações*: substituir o salmão por peito de frango ou tofu marinado; trocar a quinoa por arroz integral.\n*Armazenamento*: a quinoa pode ser guardada refrigerada por 4 dias; o salmão grelhado por 2 dias.\n*Lista de compras*: quinoa, salmão, azeite, cenoura, pimentão vermelho, brócolis, limão, sementes de abóbora.\n\n**Mini‑exercício**\nUtilizando a proporção ½/¼/¼, escolha alimentos que já tem em casa e desenhe rapidamente a divisão no prato. Anote a combinação de vegetais, proteína e carboidrato que vai preparar hoje.\n\n**Aviso**: Este guia não substitui orientação de nutricionista ou médico. Atenção a possíveis alergênicos como peixe e sementes."
+        },
+        {
+          "titulo": "Capítulo 4 – Lanches saudáveis para energia",
+          "texto": "Lanches equilibrados ajudam a manter a saciedade entre as principais refeições, evitando exageros. \n\n**Componentes ideais**\n- Fonte de proteína (iogurte, queijo cottage, homus, peito de peru).\n- Fibra (frutas, vegetais crus, granola sem açúcar).\n- Gordura boa (castanhas, sementes, abacate).\n\n**Receita exemplo – Mix de castanhas com frutas secas e iogurte natural**\n*Ingredientes (rendimento: 2 porções)*\n- 30 g de amêndoas\n- 30 g de castanha‑do‑pará\n- 20 g de nozes picadas\n- 30 g de damascos secos picados\n- 30 g de uvas‑passas sem sulfito\n- 1 copo (170 g) de iogurte natural integral\n- 1 colher (chá) de mel (opcional)\n\n*Modo de preparo*\n1. Em um recipiente hermético, misture todas as castanhas e frutas secas.\n2. Sirva 2 colheres (aprox. 40 g) do mix ao lado de um copo de iogurte.\n3. Se desejar, regue o iogurte com mel para adoçar levemente.\n\n*Tempo*: 5 min.\n*Rendimento*: 2 porções.\n*Variações*: substituir as castanhas por pistaches; usar iogurte vegetal (coco ou amêndoas) para quem evita lactose.\n*Armazenamento*: o mix pode ser guardado em pote fechado por até 2 semanas; o iogurte deve ser consumido dentro do prazo de validade.\n*Lista de compras*: amêndoas, castanha‑do‑pará, nozes, damascos secos, uvas‑passas, iogurte natural, mel.\n\n**Mini‑exercício**\nPrepare dois lanches para a próxima semana, anotando os ingredientes, as quantidades e o horário em que pretende consumi‑los. Leve‑os em recipientes reutilizáveis e observe a sensação de saciedade após o consumo.\n\n**Aviso**: Este guia não substitui orientação de nutricionista ou médico. Verifique a presença de alergênicos como castanhas, lactose ou glúten (em granolas comerciais)."
+        },
+        {
+          "titulo": "Capítulo 5 – Jantares low carb e reconfortantes",
+          "texto": "À noite, priorizar vegetais como base substitui os amidos e permite refeições leves e saborosas. \n\n**Estrutura do prato low carb**\n1. Vegetal “massa”: abobrinha, berinjela ou couve‑flor ralada.\n2. Proteína magra: peixe, carne bovina magra ou tofu.\n3. Molho leve: tomate fresco, pesto de manjericão ou molho de iogurte.\n4. Toque final: queijo ralado, sementes ou ervas frescas.\n\n**Receita exemplo – Lasanha de abobrinha com ricota e molho de tomate**\n*Ingredientes (rendimento: 4 porções)*\n- 2 abobrinhas médias (cerca de 400 g), cortadas em lâminas finas longitudinalmente\n- 250 g de ricota light\n- 1 colher (sopa) de azeite de oliva\n- 2 dentes de alho picados\n- 400 g de tomate pelado em cubos (ou molho de tomate caseiro)\n- 1 colher (chá) de orégano seco\n- 1 punhado de folhas de manjericão fresco\n- 100 g de espinafre cozido e escorrido\n- 30 g de queijo parmesão ralado\n- Sal e pimenta a gosto\n\n*Modo de preparo*\n1. Preaqueça o forno a 180 °C.\n2. Em uma frigideira, aqueça o azeite e refogue o alho por 30 seg. Adicione o tomate, o orégano, sal e pimenta. Cozinhe 10 min, mexendo, até o molho engrossar. Reserve.\n3. Misture a ricota com o espinafre, ajuste o sal.\n4. Em um refratário, faça camadas alternadas: primeiro molho de tomate, depois lâminas de abobrinha, seguida da mistura de ricota e espinafre. Repita até acabar os ingredientes, finalizando com molho e queijo parmesão.\n5. Cubra com papel alumínio e leve ao forno por 20 min. Retire o papel e gratine por mais 5 min, até o queijo dourar.\n\n*Tempo*: 40 min (preparo + forno).\n*Rendimento*: 4 porções.\n*Variações*: substituir a ricota por tofu amassado temperado; usar molho pesto ao invés de tomate.\n*Armazenamento*: pode ser refrigerado por até 3 dias ou congelado por 1 mês.\n*Lista de compras*: abobrinha, ricota, azeite, alho, tomate pelado, orégano, manjericão, espinafre, parmesão.\n\n**Mini‑exercício**\nOlhe os vegetais que tem na geladeira e crie um jantar low carb usando a estrutura acima. Anote os passos de preparo, o tempo estimado e organize a lista de compras necessária. Execute a receita na sua próxima refeição noturna.\n\n**Aviso**: Este guia não substitui orientação de nutricionista ou médico. Atenção a alergênicos como laticínios (ricota, parmesão) e frutos do mar, caso opte por peixe."
+        }
+      ],
+      "nicho": "Receitas fit e alimentação saudável",
+      "id": "p20261130-1",
+      "criado_em": "2026-11-30T19:11:36-03:00",
+      "preco_texto": "R$ 19,90",
+      "status": "pronto",
+      "plataforma": "cakto",
+      "link_compra": "https://pay.cakto.com.br/ny746w7",
+      "historico": [
+        {
+          "quando": "2026-11-30T19:11:36-03:00",
+          "evento": "aprovado por orientador + travas de código em 3 rodada(s)"
+        },
+        {
+          "quando": "2026-11-30T19:11:39-03:00",
+          "evento": "registrado na cakto por API; link recebido"
+        }
+      ]
     }
   ]
 }
