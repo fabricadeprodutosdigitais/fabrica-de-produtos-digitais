@@ -162,6 +162,60 @@
           "evento": "registrado na cakto por API; link recebido"
         }
       ]
+    },
+    {
+      "nome": "Inglês Cotidiano – Guia Prático",
+      "tipo": "Guia",
+      "preco": 8.9,
+      "promessa": "Aprenda frases e expressões úteis para usar o inglês nas situações do dia a dia e ganhar mais segurança na comunicação.",
+      "publico": "Pessoas que precisam falar inglês no cotidiano, como viajantes, estudantes e profissionais que buscam melhorar a comunicação prática.",
+      "conteudos": [
+        "Saudações e apresentações",
+        "Compras e restaurantes",
+        "Direções e transportes",
+        "Trabalho e reuniões",
+        "Telefonemas e mensagens rápidas"
+      ],
+      "descricao_oferta": "Um guia em PDF com 5 capítulos que traz passos claros, vocabulário essencial, exemplos práticos e mini‑exercícios para você usar o inglês imediatamente nas situações do dia a dia, como cumprimentos, compras, orientações, reuniões e telefonemas. Ideal para quem tem pouco tempo e quer melhorar a comunicação prática.",
+      "capitulos": [
+        {
+          "titulo": "Capítulo 1 – Saudações e apresentações",
+          "texto": "Neste capítulo você vai dominar as formas mais usadas para cumprimentar e se apresentar em inglês. Passo 1 – Aprenda as três saudações principais: Hello, Hi e Good morning/afternoon/evening. Passo 2 – Combine a saudação com a estrutura \"My name is …\" ou \"I’m …\". Passo 3 – Acrescente uma frase de cortesia, como \"Nice to meet you\" ou \"Pleased to meet you\". Vocabulário extra: How are you?, I’m from…, I live in…. Exemplo 1: \"Good morning, I’m João, I’m from Brazil. Nice to meet you!\" Exemplo 2: \"Hi, my name is Maria, I live in São Paulo. Pleased to meet you!\" Mini‑exercício 1 – Grave um áudio de 30 segundos usando as três saudações, apresentando‑se duas vezes, e depois ouça para ajustar a pronúncia. Mini‑exercício 2 – Escreva cinco variações de apresentação trocando a frase de cortesia e troque com um colega para praticar a entonação."
+        },
+        {
+          "titulo": "Capítulo 2 – Compras e restaurantes",
+          "texto": "Este capítulo traz o vocabulário essencial para fazer pedidos em lojas, cafés e restaurantes. Passo 1 – Memorize os itens mais comuns: bread, water, coffee, tea, sandwich, salad, shirt, size, color. Passo 2 – Use as fórmulas polidas \"Can I have …?\" ou \"I would like …\". Passo 3 – Pergunte o preço com \"How much is it?\" e responda \"It’s five dollars\" (valor ilustrativo). Vocabulário extra: \"Could I see the menu?\", \"Do you have…?\", \"Is it possible to…?\". Exemplo 1: \"Can I have a coffee, please? How much is it?\" Resposta: \"It’s five dollars.\" Exemplo 2: \"I would like a medium‑size blue shirt. How much does it cost?\" Resposta: \"It’s twenty‑two dollars.\" Mini‑exercício 1 – Escreva cinco frases de pedido usando \"Can I have …\" e cinco usando \"I would like …\". Mini‑exercício 2 – Simule uma conversa de pagamento: um colega faz o pedido e o outro responde o preço, praticando entonação e fluência."
+        },
+        {
+          "titulo": "Capítulo 3 – Direções e transportes",
+          "texto": "Neste capítulo você aprende a pedir e entender orientações na rua ou em transportes públicos. Passo 1 – Reforce o vocabulário de localização: left, right, straight, near, opposite, corner (esquina), traffic lights (semáforo), intersection. Passo 2 – Formule perguntas como \"How do I get to …?\" ou \"Where is the …?\". Passo 3 – Responda com instruções curtas: \"Turn left at the corner\", \"Go straight past the traffic lights\", \"It’s opposite the bank\". Vocabulário extra: bus stop, train station, subway, ticket. Exemplo 1: \"Excuse me, how do I get to the train station?\" Resposta: \"Go straight, then turn right at the traffic lights.\" Exemplo 2: \"Where is the nearest bus stop?\" Resposta: \"It’s near the corner, next to the pharmacy.\" Mini‑exercício 1 – Desenhe um mapa simples da sua vizinhança e escreva três instruções em inglês para chegar a pontos diferentes, usando as palavras \"corner\" e \"traffic lights\". Mini‑exercício 2 – Em pares, um faz a pergunta de localização e o outro responde, trocando de papéis depois de cinco rodadas."
+        },
+        {
+          "titulo": "Capítulo 4 – Trabalho e reuniões",
+          "texto": "Este capítulo foca nas expressões mais úteis para conduzir reuniões e participar de discussões no ambiente profissional. Passo 1 – Abra a reunião com frases como \"Let’s start the meeting\", \"Shall we begin?\" ou \"Good morning, everyone\". Passo 2 – Apresente opiniões usando conectores: \"I think that …\", \"In my opinion …\", \"From my perspective …\". Passo 3 – Conclua com agradecimentos e verificação de dúvidas: \"Thank you for your time\", \"Any questions?\", \"The deadline (prazo) is next Friday\". Vocabulário extra: agenda, action items, follow‑up, to‑do list. Exemplo 1: \"Good morning, let’s start the meeting. I think that the deadline should be moved to next Friday. What do you think?\" Exemplo 2: \"In my opinion we need to add a new action item to the agenda. Any questions?\" Mini‑exercício 1 – Redija um pequeno roteiro de 6 linhas para abrir, desenvolver e fechar uma reunião fictícia, incluindo ao menos duas opiniões e a frase de encerramento com \"deadline (prazo)\". Mini‑exercício 2 – Pratique o roteiro em voz alta, gravando‑se e depois ouvindo para melhorar a entonação e a fluidez."
+        },
+        {
+          "titulo": "Capítulo 5 – Telefonemas e mensagens rápidas",
+          "texto": "Neste último capítulo você aprende a conduzir chamadas curtas e a escrever mensagens de texto de forma clara e educada. Passo 1 – Inicie a ligação com a saudação \"Hello, this is … speaking\". Passo 2 – Declare o objetivo: \"I’m calling about …\", \"Could you please …?\". Passo 3 – Termine com agradecimento e despedida: \"Thanks, goodbye\". Vocabulário extra: appointment (compromisso), schedule, confirm the time (confirmar o horário), leave a message. Exemplo 1: \"Hello, this is Lucas speaking. I’m calling about the appointment on Thursday. Could you confirm the time? Thanks, goodbye.\" Exemplo 2: \"Hi, this is Sara. I’d like to schedule a quick call tomorrow. Please let me know if that works for you. Thank you.\" Mini‑exercício 1 – Escreva duas mensagens de texto: uma solicitando informação (por exemplo, horário de voo) e outra confirmando um compromisso, usando as expressões aprendidas. Mini‑exercício 2 – Simule uma chamada com um parceiro: um faz a saudação e o objetivo, o outro responde e encerra, trocando de papéis após duas rodadas."
+        }
+      ],
+      "nicho": "Inglês para o dia a dia",
+      "id": "p20261202-1",
+      "criado_em": "2026-12-02T03:46:37-03:00",
+      "preco_texto": "R$ 8,90",
+      "status": "pronto",
+      "plataforma": "cakto",
+      "link_compra": "https://pay.cakto.com.br/6t6qdhk",
+      "historico": [
+        {
+          "quando": "2026-12-02T03:46:37-03:00",
+          "evento": "aprovado por orientador + travas de código em 2 rodada(s)"
+        },
+        {
+          "quando": "2026-12-02T03:46:40-03:00",
+          "evento": "registrado na cakto por API; link recebido"
+        }
+      ]
     }
   ]
 }
