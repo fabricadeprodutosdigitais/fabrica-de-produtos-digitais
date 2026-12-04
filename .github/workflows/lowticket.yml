@@ -1,24 +1,32 @@
-name: Low Ticket (1 post por dia - PAUSADO por padrao)
+name: Low Ticket (manual + auto com produto.yml - 1 post por dia)
 
 # CORRIGIDO pos-suspensao #4851740
 # Problemas do original:
 # - 2 posts/dia (09:00 valor + 19:00 oferta R$7) = 2x mais chance de bloqueio no Instagram/Meta
 # - O post da tarde era OFERTA direta, que o Meta marca como spam / promocional
 # - 3 tentativas por execucao x 2 execucoes = ate 6 tentativas de post por dia
-# Correcao:
-# - So 1 cron: 09:00 Brasilia, post de VALOR (manha). Post de oferta removido.
+# v2 - Manual + Auto com produto.yml:
+# - SEM cron 09:00 - nao posta sozinho por horario
+# - MANUAL: voce clica em Run workflow quando quiser
+# - AUTO: dispara sozinho quando o produto.yml (v5) terminar com sucesso,
+#   e posta sobre o produto que ele acabou de postar na Cakto.
+# - So 1 post por execucao, post de VALOR (manha). Post de oferta removido.
 # - Nao faz commit, so gera artifact. Nao alimenta Pages.
 # - Para religar, mude LT_PAUSADO para false em Variables. Por padrao fica pausado
 #   ate o GitHub voltar a confiar (2-3 semanas apos o desbloqueio).
 
 on:
-  schedule:
-    - cron: "0 12 * * *"   # 09:00 Brasilia -> UNICO post do dia, post de valor
   workflow_dispatch:
     inputs:
       slot:
         description: "manha (unico slot permitido)"
         default: "manha"
+  workflow_run:
+    workflows:
+      - "Fabrica de Produtos - Unificado v5 (so Artifact, sem commit)"
+      - "Fabrica de Produtos - Unificado v4 (1 commit por dia)"
+    types: [completed]
+    # Dispara quando o produto.yml termina. So posta se ele teve sucesso (veja o if do job).
 
 concurrency:
   group: lowticket
@@ -26,6 +34,8 @@ concurrency:
 
 jobs:
   lowticket:
+    # Manual: sempre roda. Auto (via produto.yml): so roda se o produto.yml teve sucesso.
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     timeout-minutes: 30
     runs-on: ubuntu-latest
     env:
@@ -52,7 +62,7 @@ jobs:
     steps:
       - name: Checa pausa
         run: |
-          if [ "$LT_PAUSADO" = "true" ]; then echo "Low Ticket pausado por seguranca pos-suspensao. Para religar, LT_PAUSADO=false"; exit 0; fi
+          echo "Disparado por: $GITHUB_EVENT_NAME"; if [ "$LT_PAUSADO" = "true" ]; then echo "Low Ticket pausado. Para religar, LT_PAUSADO=false"; exit 0; fi
       - uses: actions/checkout@v4
         if: env.LT_PAUSADO != 'true'
       - uses: actions/setup-python@v5
