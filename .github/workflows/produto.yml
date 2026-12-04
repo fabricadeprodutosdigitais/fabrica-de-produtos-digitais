@@ -1,4 +1,4 @@
-name: Fabrica de Produtos - Unificado v4 (1 commit por dia)
+name: Fabrica de Produtos - Unificado v5 (so Artifact, sem commit)
 
 on:
   workflow_dispatch:
@@ -16,7 +16,7 @@ on:
     - cron: "0 9 * * *"  # UNICO gatilho: 06:00 Brasilia
 
 permissions:
-  contents: write
+  contents: read  # v5: sem commit, so Artifact
 
 concurrency:
   group: fabrica-produtos-unificado
@@ -102,7 +102,7 @@ jobs:
           path: docs/capas/*.png
           if-no-files-found: ignore
 
-      - name: Trava de 1 commit por dia (conta commits de hoje)
+      - name: Trava desligada (v5 - sem commit, sem trava)
         if: always()
         run: |
           feitos=$(git log --since="$(date +%F) 00:00:00 -0300" --oneline | wc -l)
@@ -118,22 +118,19 @@ jobs:
           fi
           echo "Sem arquivos de loja/Pages."
 
-      - name: UNICO commit do dia - Guarda o catalogo
+      - name: Catalogo SO como Artifact (v5 - SEM commit, SEM push, SEM Pages)
         if: always()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # CORRECAO v2: catalogo/ foi apagado na limpeza pos-suspensao.
-          # Recria as pastas vazias antes do git add, para nao dar "pathspec did not match"
-          mkdir -p catalogo docs/capas
-          # .gitkeep para a pasta existir mesmo sem produto (o git nao guarda pasta vazia)
-          touch catalogo/.gitkeep docs/.gitkeep
-          git add catalogo docs
-          if git diff --cached --name-only | grep -Ei "(^|/)index\.html$|(^|/)CNAME$|\.nojekyll$"; then echo "::error::Arquivo de loja/Pages detectado no commit, abortando"; exit 1; fi
-          if git diff --cached --quiet; then echo "Catalogo sem mudancas"; exit 0; fi
-          git commit -m "Atualiza catalogo (1x/dia)"
-          git pull --rebase origin "$GITHUB_REF_NAME"
-          git push origin "HEAD:$GITHUB_REF_NAME"
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalogo-do-dia
+          path: |
+            catalogo/
+            docs/capas/
+          if-no-files-found: ignore
+          retention-days: 14
+        # v5: NENHUM git add / git commit / git push do catalogo.
+        # O catalogo fica SO como Artifact para voce baixar e subir na Cakto.
+        # Nada vai para o GitHub Pages, nada vira loja.
 
       - name: Pacotes de cadastro
         if: always()
