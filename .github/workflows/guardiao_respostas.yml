@@ -1,0 +1,38 @@
+name: Guardiao Respostas
+
+# Guardiao: roda depois do Respostas, diagnostica e auto-corrige.
+# Se o Respostas nao respondeu, ele descobre se e token, permissao,
+# post antigo, ou comentario do proprio perfil, e corrige o que der.
+
+on:
+  schedule:
+    - cron: "5 * * * *"  # 5 min depois do Respostas (que roda no minuto 0)
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Respostas (comentarios + DM, onde perguntar primeiro)"]
+    types: [completed]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: guardiao-respostas
+  cancel-in-progress: false
+
+jobs:
+  guardiao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      META_LONG_LIVED_TOKEN: ${{ secrets.META_LONG_LIVED_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instala dependencias
+        run: pip install requests
+      - name: Guardiao diagnostica e corrige
+        run: python fabrica_produtos/guardiao_respostas.py
