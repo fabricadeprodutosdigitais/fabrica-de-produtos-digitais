@@ -1,0 +1,43 @@
+name: Respostas (comentarios + DM, onde perguntar primeiro)
+
+# Responde onde o cliente perguntou primeiro:
+# - Comentarios Instagram
+# - Comentarios Facebook
+# - DM Instagram / Messenger (via Conversations da Pagina)
+# 1x por hora, 1 resposta por mensagem, nunca repete.
+# Nao mexe no reels.yml.
+
+on:
+  schedule:
+    - cron: "0 * * * *"  # 1x por hora
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true = so mostra o que responderia (nao responde). false = responde de verdade"
+        default: "true"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: respostas
+  cancel-in-progress: false
+
+jobs:
+  respostas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      RESPOSTAS_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run || 'false' }}
+      META_LONG_LIVED_TOKEN: ${{ secrets.META_LONG_LIVED_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instala dependencias
+        run: pip install requests
+      - name: Responde onde perguntar primeiro
+        run: python fabrica_produtos/responder_comentarios.py
